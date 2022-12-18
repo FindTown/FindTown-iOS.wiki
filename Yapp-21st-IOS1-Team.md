@@ -1,1 +1,1 @@
-Welcome to the 21st-iOS-Team-1-iOS wiki!
+안녕하세요👋 동네소개팀의 위키입니다🏡
