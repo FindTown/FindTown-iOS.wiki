@@ -9,7 +9,5 @@
 
 ### UI
 
-### Netwoking
-
 ### Etc
 [Package를 이용한 모듈화](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/Package%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%AA%A8%EB%93%88%ED%99%94)
