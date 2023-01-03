@@ -51,7 +51,7 @@ Coordinator를 사용해보면서 제가 느꼈던 장점, 단점을 정리해�
 > Coordinator를 사용하는 과정에서 휴먼에러가 발생하기 쉽다 ( 보일러 플레이트 발생 )
 > 
 
-→ Enum을 활용하고 최대한 단순한 구조로 설계하자!
+→ Enum, protocol을 잘 활용하고 최대한 단순한 구조로 설계하자!
 
 RxFlow와 https://github.com/AlbertMontserrat/CoordinatorsAutoHandled 을 참고하여 저희 Coordinator를 설계하였습니다
 
