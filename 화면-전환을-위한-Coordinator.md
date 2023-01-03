@@ -14,7 +14,7 @@
 <img width="510" alt="스크린샷 2023-01-03 오전 10 11 30" src="https://user-images.githubusercontent.com/40068674/210290939-8e5759e2-b5ca-449c-9a57-dc6bdb7b22b3.png">
 <img width="695" alt="스크린샷 2023-01-03 오전 10 55 30" src="https://user-images.githubusercontent.com/40068674/210291021-9066b9dc-9b9b-4007-87d5-fd5627281ab1.png">
 
-childCoordinator, parentCoordinator를 지정하고고 finish를 하기 위해 childFinishDelegate를 설정해줘야했습니다.
+childCoordinator, parentCoordinator를 지정하고 finish를 하기 위해 childFinishDelegate를 설정해줘야했습니다.
 
 저는 타 프로젝트를 진행할때 큰 실수를 하였는데요 backButton을 이용해 pop되는 로직이 실행될때는 Coordinator 파일이 메모리에서 해제되지 않는 버그를 발견하기도 했습니다 🥲
 
@@ -33,7 +33,7 @@ Coordinator를 사용해보면서 제가 느꼈던 장점, 단점을 정리해�
 **단점**
 
 - ViewModel, ViewController객체를 포함하면서 메모리 관리에 불편함이 있을 수 있다
-- Coordinator를 사용하는 과정에서 휴먼에러가 발생하기 쉽다 ( 보일러 플레이트 발생 )
+- Coordinator를 사용하는 과정에서 휴먼에러가 발생하기 쉽다 ( 보일러 플레이트 또한 발생 )
 
 저희 팀은 Coordinator를 도입할지 고민을 해보았고 위에 적은 단점을 개선한 Coordinator를 설계하기로 결정하였습니다
 
@@ -51,7 +51,7 @@ Coordinator를 사용해보면서 제가 느꼈던 장점, 단점을 정리해�
 > Coordinator를 사용하는 과정에서 휴먼에러가 발생하기 쉽다 ( 보일러 플레이트 발생 )
 > 
 
-→ Enum과 최대한 단순한 구조로 설계하자!
+→ Enum을 활용하고 최대한 단순한 구조로 설계하자!
 
 RxFlow와 https://github.com/AlbertMontserrat/CoordinatorsAutoHandled 을 참고하여 저희 Coordinator를 설계하였습니다
 
