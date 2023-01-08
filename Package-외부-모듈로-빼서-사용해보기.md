@@ -102,4 +102,12 @@ URL 부분에 방금 만든 [레포 주소](https://github.com/ungchun/FindTownL
 >
 이 글을 빌려서 제 호들갑에 같이 고민해주신 우리 iOS 팀원분들 감사합니다~  
 
+>  
 
+<br> 
+
+[참고]
+>
+[Swift Package 의존성 추가, 생성, 배포 방법](https://phillip5094.tistory.com/23)   
+
+[[SwiftPM] Swift Package Manager를 이용하여 패키지를 통합 관리하기 - Proxy Module](https://minsone.github.io/ios/mac/swift-package-manager-proxy-modular)
