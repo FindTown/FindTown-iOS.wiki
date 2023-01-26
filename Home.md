@@ -15,4 +15,6 @@
 ### Etc
 [Package를 이용한 모듈화](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/Package%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%AA%A8%EB%93%88%ED%99%94)  
 
-[Package 외부 모듈로 빼서 사용해보기](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/Package-%EC%99%B8%EB%B6%80-%EB%AA%A8%EB%93%88%EB%A1%9C-%EB%B9%BC%EC%84%9C-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)
+[Package 외부 모듈로 빼서 사용해보기](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/Package-%EC%99%B8%EB%B6%80-%EB%AA%A8%EB%93%88%EB%A1%9C-%EB%B9%BC%EC%84%9C-%EC%82%AC%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0)  
+
+[다른 Package의 Resource 파일 사용하기](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/%EB%8B%A4%EB%A5%B8-Package%EC%9D%98-Resource-%ED%8C%8C%EC%9D%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
