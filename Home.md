@@ -12,6 +12,8 @@
 
 [[DropDown] View 외부를 클릭했을 경우 dismiss 되도록 기능을 구현해보자](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/%5BDropDown%5D-View-%EC%99%B8%EB%B6%80%EB%A5%BC-%ED%81%B4%EB%A6%AD%ED%96%88%EC%9D%84-%EA%B2%BD%EC%9A%B0-dismiss-%EB%90%98%EB%8F%84%EB%A1%9D-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%B4%EB%B3%B4%EC%9E%90)
 
+[View, Cell의 터치범위를 넓혀보자](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/View,-Cell%EC%9D%98-%ED%84%B0%EC%B9%98%EB%B2%94%EC%9C%84%EB%A5%BC-%EB%84%93%ED%98%80%EB%B3%B4%EC%9E%90)
+
 ### Etc
 [Package를 이용한 모듈화](https://github.com/YAPP-Github/21st-iOS-Team-1-iOS/wiki/Package%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%AA%A8%EB%93%88%ED%99%94)  
 
