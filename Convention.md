@@ -30,3 +30,7 @@ main, develop, feature, hotfix, release
 - SwiftLint 적용
 - [StyleShareGuide](https://github.com/StyleShare/swift-style-guide)
 
+<br>
+
+## Code Review 규칙
+- [Pn 룰](https://blog.banksalad.com/tech/banksalad-code-review-culture/)
